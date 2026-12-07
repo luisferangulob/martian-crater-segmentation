@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "martian-crater-segmentation"
+version = "0.2.0"
+description = "Local release candidate for Mars crater segmentation research"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "rasterio>=1.4", "shapely>=2", "pyproj>=3.6", "pyogrio>=0.10"]
+
+[project.optional-dependencies]
+figures = ["matplotlib>=3.8"]
+
+[tool.setuptools.packages.find]
+include = ["martian_craters*"]

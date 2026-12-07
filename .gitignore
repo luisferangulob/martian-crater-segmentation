@@ -1,0 +1,14 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.pt
+*.pth
+*.tif
+*.tiff
+*.shp
+*.shx
+*.dbf
+*.gpkg
+*.npz
+*.zip
+.env

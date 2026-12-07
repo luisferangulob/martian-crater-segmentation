@@ -1,0 +1,20 @@
+{
+  "class_name": "on_glacier_craters",
+  "epochs_max": 24,
+  "patience": 7,
+  "min_epochs": 9,
+  "learning_rate": 0.0005,
+  "weight_decay": 0.0005,
+  "batch": 1,
+  "amp": false,
+  "seed": 42,
+  "train_native_pixels": 192,
+  "validation_native_pixels": 192,
+  "inference_native_pixels": 192,
+  "inference_stride": 144,
+  "inference_confidence": 0.25,
+  "validation_confidence_floor": 0.001,
+  "mask_iou_threshold": 0.5,
+  "frozen_backbone_modules": 5,
+  "provenance_sha256": "c4c2f6fc2b03221142ee2c5a771ce3ee7af244bb1bb6d4b44c8f9e67a574cbce"
+}

@@ -1,0 +1,38 @@
+{
+  "model": "yolov8n-seg",
+  "epochs": 100,
+  "image_size": 640,
+  "classes": [
+    "crater"
+  ],
+  "batch_size": 1,
+  "amp": false,
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0005,
+  "learning_rate_schedule": "constant; same initial lr as the completed detector",
+  "workers": 2,
+  "seed": 42,
+  "gradient_clip_norm": 10,
+  "augmentations": {
+    "horizontal_flip": 0.5,
+    "vertical_flip": 0.5,
+    "synchronized": [
+      "image",
+      "instance_masks",
+      "loss_mask",
+      "boxes"
+    ],
+    "mosaic": false,
+    "mixup": false
+  },
+  "segmentation_target": "preserved source-polygon footprint clipped to tile and intersected with unchanged original loss mask",
+  "mask_loss": "native 640px per-instance BCE, normalized only by valid GT-crop pixels; shared YOLOv8 prototypes upsampled bilinearly",
+  "assignment": "reused preassignment_compact_v2: physically exclude invalid anchors before target assignment and score normalization",
+  "validation_unique_craters": 44,
+  "test_used": false,
+  "training_record_policy": "supplied_positive_labels_only",
+  "training_records": 396,
+  "optimizer_updates_per_epoch": 396,
+  "provenance_sha256": "5c14e8a7a438e4dd650eda0891490667e1c5f03d75de2808ee6acc57cafac4db"
+}

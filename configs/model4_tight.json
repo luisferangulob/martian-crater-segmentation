@@ -1,0 +1,46 @@
+{
+  "model": "yolov8n-seg",
+  "epochs": 100,
+  "image_size": 512,
+  "classes": [
+    "crater"
+  ],
+  "batch_size": 1,
+  "amp": false,
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0005,
+  "learning_rate_schedule": "constant; same initial lr as the completed detector",
+  "workers": 2,
+  "seed": 42,
+  "gradient_clip_norm": 10,
+  "augmentations": {
+    "horizontal_flip": 0.5,
+    "vertical_flip": 0.5,
+    "synchronized": [
+      "image",
+      "instance_masks",
+      "loss_mask",
+      "boxes"
+    ],
+    "mosaic": false,
+    "mixup": false
+  },
+  "segmentation_target": "preserved whole source-polygon native raster intersect original parent validity, crop, nearest resize500 and ignore pad512",
+  "mask_loss": "unchanged mask-aware instance BCE at actual input dimensions; training512 validation640",
+  "assignment": "reused preassignment_compact_v2: physically exclude invalid anchors before target assignment and score normalization",
+  "validation_unique_craters": 44,
+  "test_used": false,
+  "training_record_policy": "tight_source_polygon_centered_at_least_half_visible",
+  "training_records": 254,
+  "optimizer_updates_per_epoch": 254,
+  "content_size": 500,
+  "padding": [
+    6,
+    6,
+    6,
+    6
+  ],
+  "primary_validation_image_size": 640,
+  "provenance_sha256": "d34b20934d23a7227072653e5e5f3fdac214d294d3bdd405fad395c7fdd3b29f"
+}

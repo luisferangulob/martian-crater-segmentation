@@ -1,0 +1,9 @@
+# Portable validation stack, tested with CPython 3.14.5 on macOS.
+numpy==2.4.6
+rasterio==1.5.2
+shapely==2.2.0
+pyproj==3.8.0
+pyogrio==0.13.0
+
+# Optional render path.
+matplotlib==3.10.9

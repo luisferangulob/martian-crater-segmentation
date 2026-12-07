@@ -1,0 +1,52 @@
+{
+  "model": "yolov8n-seg",
+  "epochs": 100,
+  "image_size": 512,
+  "classes": [
+    "crater"
+  ],
+  "batch_size": 1,
+  "amp": false,
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0005,
+  "learning_rate_schedule": "constant; same initial lr as the completed detector",
+  "workers": 2,
+  "seed": 42,
+  "gradient_clip_norm": 10,
+  "augmentations": {
+    "horizontal_flip": 0.5,
+    "vertical_flip": 0.5,
+    "synchronized": [
+      "image",
+      "instance_masks",
+      "loss_mask",
+      "boxes"
+    ],
+    "mosaic": false,
+    "mixup": false
+  },
+  "validation_unique_craters": 44,
+  "training_records": 163,
+  "training_record_policy": "original_TIFF_native500_full_valid_train_windows_full_source_visibility_at_least_half",
+  "optimizer_updates_per_epoch": 163,
+  "primary_validation_image_size": 640,
+  "content_size": 500,
+  "padding": [
+    6,
+    6,
+    6,
+    6
+  ],
+  "resize_factor": 1.0,
+  "assignment": "unchanged preassignment_compact_v2",
+  "mask_loss": "unchanged PolygonIgnoreLoss at actual input dimensions",
+  "segmentation_target": "full source polygon common-grid native raster clipped to window and original geographic/science eligibility; no resampling",
+  "test_used": false,
+  "diagnostic_epochs": [
+    10,
+    25
+  ],
+  "early_stop_policy": "At epoch25 only: all latest10 epochs mask AP50<.001, mAP50-95<.0001 and <=1/44 matched, AND at least3 repeated high-confidence local-shape pairs across >=2 training source regions whose local IoU>=.8 but geographic IoU<.5 and local centroid distance<=12px under shifted windows. No stopping for low early mAP alone.",
+  "provenance_sha256": "400d8800f82e9672527a3575144c6e76c79c9253a2ee65c4a5731d534b8d4aa7"
+}

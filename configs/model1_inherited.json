@@ -1,0 +1,14 @@
+{
+  "role": "inference-only legacy reference",
+  "training_image_size": 1024,
+  "ultralytics": "8.2.103",
+  "torch": "2.4.1+cu121",
+  "training_epoch_verified": false,
+  "selected_epoch": null,
+  "shared_validation_metrics": null,
+  "inference": {
+    "tile_px": 640,
+    "stride_px": 480,
+    "confidence": 0.25
+  }
+}

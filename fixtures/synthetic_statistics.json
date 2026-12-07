@@ -1,0 +1,11 @@
+{
+  "scope": "Synthetic example for software verification. No observations of Mars.",
+  "archive_score_floor": 0.25,
+  "scores": [0.90, 0.88, 0.73, 0.52],
+  "ious": [[0.81,0,0],[0.75,0,0],[0,0.72,0],[0,0,0.35]],
+  "catalog_diameters": [10,20,30],
+  "diameter_edges": [5,15,25,35],
+  "diameter_unit": "synthetic pixels",
+  "diameter_pairs": [{"reference":10,"observed":11},{"reference":20,"observed":18}],
+  "sample_overlaps": [0,0.35,0.72,0.81]
+}

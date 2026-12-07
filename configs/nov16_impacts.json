@@ -1,0 +1,16 @@
+{
+  "class_name": "preliminary_impacts",
+  "max_epochs": 24,
+  "partial_frozen_backbone_modules": 5,
+  "learning_rate": 0.0005,
+  "weight_decay": 0.0005,
+  "input_size": 512,
+  "fixed_model_pixel_scale_factor": 8,
+  "amp": false,
+  "batch": 1,
+  "seed": 42,
+  "inference_confidence": 0.25,
+  "skip_final_if_no_own_positive_learning": true,
+  "class_note": "Irregular impact terrain polygon; no crater-circle fit.",
+  "provenance_sha256": "0bd361c90cfde57c474c29eb532fcb9f72eb4dff61e80a27631dc8b4f8952833"
+}
